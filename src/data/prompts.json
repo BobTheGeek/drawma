@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "prompt-001",
+    "text": "Cat",
+    "category": "easy",
+    "tags": ["animal", "pet", "common"],
+    "estimatedDrawTime": 45,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-002",
+    "text": "Dog",
+    "category": "easy",
+    "tags": ["animal", "pet", "common"],
+    "estimatedDrawTime": 45,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-003",
+    "text": "House",
+    "category": "easy",
+    "tags": ["building", "object", "common"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-004",
+    "text": "Tree",
+    "category": "easy",
+    "tags": ["nature", "plant", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-005",
+    "text": "Car",
+    "category": "easy",
+    "tags": ["vehicle", "object", "common"],
+    "estimatedDrawTime": 50,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-006",
+    "text": "Sun",
+    "category": "easy",
+    "tags": ["nature", "celestial", "common"],
+    "estimatedDrawTime": 25,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-007",
+    "text": "Moon",
+    "category": "easy",
+    "tags": ["nature", "celestial", "common"],
+    "estimatedDrawTime": 25,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-008",
+    "text": "Star",
+    "category": "easy",
+    "tags": ["nature", "celestial", "common"],
+    "estimatedDrawTime": 20,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-009",
+    "text": "Heart",
+    "category": "easy",
+    "tags": ["shape", "symbol", "common"],
+    "estimatedDrawTime": 25,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-010",
+    "text": "Flower",
+    "category": "easy",
+    "tags": ["nature", "plant", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-011",
+    "text": "Apple",
+    "category": "easy",
+    "tags": ["food", "fruit", "common"],
+    "estimatedDrawTime": 30,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-012",
+    "text": "Banana",
+    "category": "easy",
+    "tags": ["food", "fruit", "common"],
+    "estimatedDrawTime": 30,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-013",
+    "text": "Pizza",
+    "category": "easy",
+    "tags": ["food", "common"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-014",
+    "text": "Hamburger",
+    "category": "easy",
+    "tags": ["food", "common"],
+    "estimatedDrawTime": 45,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-015",
+    "text": "Ice cream",
+    "category": "easy",
+    "tags": ["food", "dessert", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-016",
+    "text": "Coffee",
+    "category": "easy",
+    "tags": ["food", "drink", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-017",
+    "text": "Smile",
+    "category": "easy",
+    "tags": ["emotion", "face", "common"],
+    "estimatedDrawTime": 20,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-018",
+    "text": "Eye",
+    "category": "easy",
+    "tags": ["body", "face", "common"],
+    "estimatedDrawTime": 30,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-019",
+    "text": "Hand",
+    "category": "easy",
+    "tags": ["body", "common"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-020",
+    "text": "Hat",
+    "category": "easy",
+    "tags": ["clothing", "object", "common"],
+    "estimatedDrawTime": 30,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-021",
+    "text": "Shoe",
+    "category": "easy",
+    "tags": ["clothing", "object", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-022",
+    "text": "Book",
+    "category": "easy",
+    "tags": ["object", "common"],
+    "estimatedDrawTime": 30,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-023",
+    "text": "Pencil",
+    "category": "easy",
+    "tags": ["object", "tool", "common"],
+    "estimatedDrawTime": 25,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-024",
+    "text": "Ball",
+    "category": "easy",
+    "tags": ["object", "toy", "common"],
+    "estimatedDrawTime": 20,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-025",
+    "text": "Bicycle",
+    "category": "easy",
+    "tags": ["vehicle", "object", "common"],
+    "estimatedDrawTime": 50,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-026",
+    "text": "Fish",
+    "category": "easy",
+    "tags": ["animal", "nature", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-027",
+    "text": "Bird",
+    "category": "easy",
+    "tags": ["animal", "nature", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-028",
+    "text": "Butterfly",
+    "category": "easy",
+    "tags": ["animal", "insect", "nature"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-029",
+    "text": "Rainbow",
+    "category": "easy",
+    "tags": ["nature", "weather", "common"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-030",
+    "text": "Cloud",
+    "category": "easy",
+    "tags": ["nature", "weather", "common"],
+    "estimatedDrawTime": 25,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-031",
+    "text": "Chair",
+    "category": "easy",
+    "tags": ["furniture", "object", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-032",
+    "text": "Table",
+    "category": "easy",
+    "tags": ["furniture", "object", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-033",
+    "text": "Clock",
+    "category": "easy",
+    "tags": ["object", "time", "common"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-034",
+    "text": "Balloon",
+    "category": "easy",
+    "tags": ["object", "toy", "common"],
+    "estimatedDrawTime": 25,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-035",
+    "text": "Cup",
+    "category": "easy",
+    "tags": ["object", "common"],
+    "estimatedDrawTime": 25,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-036",
+    "text": "Glasses",
+    "category": "easy",
+    "tags": ["object", "clothing", "common"],
+    "estimatedDrawTime": 30,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-037",
+    "text": "Snowman",
+    "category": "easy",
+    "tags": ["winter", "object", "common"],
+    "estimatedDrawTime": 45,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-038",
+    "text": "Candle",
+    "category": "easy",
+    "tags": ["object", "common"],
+    "estimatedDrawTime": 30,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-039",
+    "text": "Key",
+    "category": "easy",
+    "tags": ["object", "tool", "common"],
+    "estimatedDrawTime": 25,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-040",
+    "text": "Camera",
+    "category": "easy",
+    "tags": ["object", "technology", "common"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-041",
+    "text": "Umbrella",
+    "category": "easy",
+    "tags": ["object", "weather", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-042",
+    "text": "Bee",
+    "category": "easy",
+    "tags": ["animal", "insect", "nature"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-043",
+    "text": "Carrot",
+    "category": "easy",
+    "tags": ["food", "vegetable", "common"],
+    "estimatedDrawTime": 30,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-044",
+    "text": "Strawberry",
+    "category": "easy",
+    "tags": ["food", "fruit", "common"],
+    "estimatedDrawTime": 30,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-045",
+    "text": "Mushroom",
+    "category": "easy",
+    "tags": ["nature", "plant", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-046",
+    "text": "Cactus",
+    "category": "easy",
+    "tags": ["nature", "plant", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-047",
+    "text": "Boat",
+    "category": "easy",
+    "tags": ["vehicle", "object", "common"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-048",
+    "text": "Kite",
+    "category": "easy",
+    "tags": ["object", "toy", "common"],
+    "estimatedDrawTime": 30,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-049",
+    "text": "Sock",
+    "category": "easy",
+    "tags": ["clothing", "object", "common"],
+    "estimatedDrawTime": 25,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-050",
+    "text": "Crown",
+    "category": "easy",
+    "tags": ["object", "royalty", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-051",
+    "text": "Elephant",
+    "category": "medium",
+    "tags": ["animal", "nature"],
+    "estimatedDrawTime": 60,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-052",
+    "text": "Giraffe",
+    "category": "medium",
+    "tags": ["animal", "nature"],
+    "estimatedDrawTime": 60,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-053",
+    "text": "Penguin",
+    "category": "medium",
+    "tags": ["animal", "nature"],
+    "estimatedDrawTime": 55,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-054",
+    "text": "Octopus",
+    "category": "medium",
+    "tags": ["animal", "nature", "ocean"],
+    "estimatedDrawTime": 65,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-055",
+    "text": "Dragon",
+    "category": "medium",
+    "tags": ["mythical", "creature", "fantasy"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-056",
+    "text": "Unicorn",
+    "category": "medium",
+    "tags": ["mythical", "creature", "fantasy"],
+    "estimatedDrawTime": 65,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-057",
+    "text": "Lighthouse",
+    "category": "medium",
+    "tags": ["building", "ocean", "structure"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-058",
+    "text": "Castle",
+    "category": "medium",
+    "tags": ["building", "fantasy", "structure"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-059",
+    "text": "Volcano",
+    "category": "medium",
+    "tags": ["nature", "landscape"],
+    "estimatedDrawTime": 60,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-060",
+    "text": "Waterfall",
+    "category": "medium",
+    "tags": ["nature", "landscape", "water"],
+    "estimatedDrawTime": 65,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-061",
+    "text": "Skateboard",
+    "category": "medium",
+    "tags": ["object", "sport", "vehicle"],
+    "estimatedDrawTime": 55,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-062",
+    "text": "Parachute",
+    "category": "medium",
+    "tags": ["object", "activity"],
+    "estimatedDrawTime": 60,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-063",
+    "text": "Helicopter",
+    "category": "medium",
+    "tags": ["vehicle", "aircraft"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-064",
+    "text": "Rocket",
+    "category": "medium",
+    "tags": ["vehicle", "space", "sci-fi"],
+    "estimatedDrawTime": 60,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-065",
+    "text": "Telescope",
+    "category": "medium",
+    "tags": ["object", "science", "space"],
+    "estimatedDrawTime": 55,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-066",
+    "text": "Backpack",
+    "category": "medium",
+    "tags": ["object", "common"],
+    "estimatedDrawTime": 50,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-067",
+    "text": "Treasure chest",
+    "category": "medium",
+    "tags": ["object", "pirate", "fantasy"],
+    "estimatedDrawTime": 65,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-068",
+    "text": "Sword",
+    "category": "medium",
+    "tags": ["object", "weapon", "fantasy"],
+    "estimatedDrawTime": 50,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-069",
+    "text": "Campfire",
+    "category": "medium",
+    "tags": ["nature", "object", "activity"],
+    "estimatedDrawTime": 55,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-070",
+    "text": "Tent",
+    "category": "medium",
+    "tags": ["object", "camping", "activity"],
+    "estimatedDrawTime": 50,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-071",
+    "text": "Robot",
+    "category": "medium",
+    "tags": ["sci-fi", "technology", "character"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-072",
+    "text": "Alien",
+    "category": "medium",
+    "tags": ["sci-fi", "creature", "character"],
+    "estimatedDrawTime": 60,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-073",
+    "text": "Wizard",
+    "category": "medium",
+    "tags": ["fantasy", "character", "person"],
+    "estimatedDrawTime": 65,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-074",
+    "text": "Pirate",
+    "category": "medium",
+    "tags": ["character", "person", "adventure"],
+    "estimatedDrawTime": 65,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-075",
+    "text": "Astronaut",
+    "category": "medium",
+    "tags": ["character", "person", "space", "sci-fi"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-076",
+    "text": "Chef",
+    "category": "medium",
+    "tags": ["character", "person", "occupation"],
+    "estimatedDrawTime": 60,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-077",
+    "text": "Detective",
+    "category": "medium",
+    "tags": ["character", "person", "occupation"],
+    "estimatedDrawTime": 60,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-078",
+    "text": "Superhero",
+    "category": "medium",
+    "tags": ["character", "person", "fantasy"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-079",
+    "text": "Mermaid",
+    "category": "medium",
+    "tags": ["mythical", "character", "fantasy", "ocean"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-080",
+    "text": "Dinosaur",
+    "category": "medium",
+    "tags": ["animal", "prehistoric", "creature"],
+    "estimatedDrawTime": 65,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-081",
+    "text": "Spaceship",
+    "category": "medium",
+    "tags": ["vehicle", "space", "sci-fi"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-082",
+    "text": "Cat teaching yoga",
+    "category": "medium",
+    "tags": ["animal", "activity", "funny", "irony"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-083",
+    "text": "Robot baking cookies",
+    "category": "medium",
+    "tags": ["sci-fi", "activity", "funny", "combination"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-084",
+    "text": "Dragon afraid of heights",
+    "category": "medium",
+    "tags": ["mythical", "emotion", "funny", "irony"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-085",
+    "text": "Ninja slicing pizza",
+    "category": "medium",
+    "tags": ["person", "activity", "funny", "combination"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-086",
+    "text": "Wizard fixing computer",
+    "category": "medium",
+    "tags": ["fantasy", "activity", "funny", "modern"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-087",
+    "text": "Astronaut walking dog",
+    "category": "medium",
+    "tags": ["person", "activity", "funny", "combination"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-088",
+    "text": "Vampire dentist",
+    "category": "medium",
+    "tags": ["creature", "occupation", "funny", "irony"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-089",
+    "text": "Pirate doing laundry",
+    "category": "medium",
+    "tags": ["person", "activity", "funny", "combination"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-090",
+    "text": "Ghost eating breakfast",
+    "category": "medium",
+    "tags": ["creature", "activity", "funny", "combination"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-091",
+    "text": "Mermaid riding bicycle",
+    "category": "medium",
+    "tags": ["mythical", "activity", "funny", "irony"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-092",
+    "text": "Superhero grocery shopping",
+    "category": "medium",
+    "tags": ["person", "activity", "funny", "modern"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-093",
+    "text": "Dinosaur playing guitar",
+    "category": "medium",
+    "tags": ["animal", "activity", "funny", "combination"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-094",
+    "text": "Alien playing basketball",
+    "category": "medium",
+    "tags": ["creature", "activity", "funny", "sport"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-095",
+    "text": "Penguin surfing",
+    "category": "medium",
+    "tags": ["animal", "activity", "funny", "sport"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-096",
+    "text": "Bear riding motorcycle",
+    "category": "medium",
+    "tags": ["animal", "activity", "funny", "combination"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-097",
+    "text": "Zombie wedding",
+    "category": "medium",
+    "tags": ["creature", "scenario", "funny", "event"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-098",
+    "text": "Octopus knitting",
+    "category": "medium",
+    "tags": ["animal", "activity", "funny", "creative"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-099",
+    "text": "Sloth racing car",
+    "category": "medium",
+    "tags": ["animal", "activity", "funny", "irony"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-100",
+    "text": "Cactus hugging",
+    "category": "medium",
+    "tags": ["plant", "activity", "funny", "irony"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-101",
+    "text": "Time travel",
+    "category": "hard",
+    "tags": ["concept", "abstract", "sci-fi"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-102",
+    "text": "Procrastination",
+    "category": "hard",
+    "tags": ["concept", "abstract", "emotion"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-103",
+    "text": "Democracy",
+    "category": "hard",
+    "tags": ["concept", "abstract", "political"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-104",
+    "text": "Gravity",
+    "category": "hard",
+    "tags": ["concept", "abstract", "science"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-105",
+    "text": "Social media",
+    "category": "hard",
+    "tags": ["concept", "modern", "technology"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-106",
+    "text": "Climate change",
+    "category": "hard",
+    "tags": ["concept", "abstract", "environment"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-107",
+    "text": "Artificial intelligence",
+    "category": "hard",
+    "tags": ["concept", "abstract", "technology"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-108",
+    "text": "Nostalgia",
+    "category": "hard",
+    "tags": ["concept", "abstract", "emotion"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-109",
+    "text": "Butterfly effect",
+    "category": "hard",
+    "tags": ["concept", "abstract", "science"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-110",
+    "text": "Identity crisis",
+    "category": "hard",
+    "tags": ["concept", "abstract", "emotion"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-111",
+    "text": "Generation gap",
+    "category": "hard",
+    "tags": ["concept", "abstract", "social"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-112",
+    "text": "Work-life balance",
+    "category": "hard",
+    "tags": ["concept", "abstract", "modern"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-113",
+    "text": "Peer pressure",
+    "category": "hard",
+    "tags": ["concept", "abstract", "social"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-114",
+    "text": "Breaking news",
+    "category": "hard",
+    "tags": ["concept", "modern", "media"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-115",
+    "text": "Supply and demand",
+    "category": "hard",
+    "tags": ["concept", "abstract", "economy"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-116",
+    "text": "Cause and effect",
+    "category": "hard",
+    "tags": ["concept", "abstract", "philosophy"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-117",
+    "text": "Double standards",
+    "category": "hard",
+    "tags": ["concept", "abstract", "social"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-118",
+    "text": "Mixed emotions",
+    "category": "hard",
+    "tags": ["concept", "abstract", "emotion"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-119",
+    "text": "Inner peace",
+    "category": "hard",
+    "tags": ["concept", "abstract", "emotion"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-120",
+    "text": "Plot twist",
+    "category": "hard",
+    "tags": ["concept", "abstract", "narrative"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-121",
+    "text": "Comfort zone",
+    "category": "hard",
+    "tags": ["concept", "abstract", "psychology"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-122",
+    "text": "First impression",
+    "category": "hard",
+    "tags": ["concept", "abstract", "social"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-123",
+    "text": "Food chain",
+    "category": "hard",
+    "tags": ["concept", "science", "nature"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-124",
+    "text": "Chain reaction",
+    "category": "hard",
+    "tags": ["concept", "abstract", "science"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-125",
+    "text": "Vicious cycle",
+    "category": "hard",
+    "tags": ["concept", "abstract", "pattern"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-126",
+    "text": "Brainstorming",
+    "category": "hard",
+    "tags": ["concept", "abstract", "creative"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-127",
+    "text": "Mind reading",
+    "category": "hard",
+    "tags": ["concept", "abstract", "fantasy"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-128",
+    "text": "Time management",
+    "category": "hard",
+    "tags": ["concept", "abstract", "modern"],
+    "estimatedDrawTime": 90,
+    "polarityScore": 0
+  },
+  {
+    "id": "prompt-129",
+    "text": "Problem solving",
+    "category": "hard",
+    "tags": ["concept", "abstract", "creative"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-130",
+    "text": "Communication breakdown",
+    "category": "hard",
+    "tags": ["concept", "abstract", "social"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-131",
+    "text": "Trust issues",
+    "category": "hard",
+    "tags": ["concept", "abstract", "emotion"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-132",
+    "text": "Personal space",
+    "category": "hard",
+    "tags": ["concept", "abstract", "social"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-133",
+    "text": "Teamwork",
+    "category": "hard",
+    "tags": ["concept", "abstract", "social"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-134",
+    "text": "Monday morning feeling",
+    "category": "hard",
+    "tags": ["concept", "emotion", "modern"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-135",
+    "text": "The internet",
+    "category": "hard",
+    "tags": ["concept", "technology", "modern"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-136",
+    "text": "Stress",
+    "category": "hard",
+    "tags": ["concept", "emotion", "abstract"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-137",
+    "text": "Imagination",
+    "category": "hard",
+    "tags": ["concept", "abstract", "creative"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-138",
+    "text": "The future",
+    "category": "hard",
+    "tags": ["concept", "abstract", "time"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-139",
+    "text": "Silence",
+    "category": "hard",
+    "tags": ["concept", "abstract", "sensory"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-140",
+    "text": "Speed",
+    "category": "hard",
+    "tags": ["concept", "abstract", "motion"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-141",
+    "text": "Evolution",
+    "category": "hard",
+    "tags": ["concept", "science", "abstract"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-142",
+    "text": "Virtual reality",
+    "category": "hard",
+    "tags": ["concept", "technology", "sci-fi"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-143",
+    "text": "Photosynthesis",
+    "category": "hard",
+    "tags": ["concept", "science", "nature"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-144",
+    "text": "Optical illusion",
+    "category": "hard",
+    "tags": ["concept", "abstract", "visual"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-145",
+    "text": "Deja vu",
+    "category": "hard",
+    "tags": ["concept", "abstract", "psychology"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-146",
+    "text": "Culture shock",
+    "category": "hard",
+    "tags": ["concept", "abstract", "social"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-147",
+    "text": "Self-improvement",
+    "category": "hard",
+    "tags": ["concept", "abstract", "psychology"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-148",
+    "text": "Leadership",
+    "category": "hard",
+    "tags": ["concept", "abstract", "social"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-149",
+    "text": "Motivation",
+    "category": "hard",
+    "tags": ["concept", "abstract", "emotion"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-150",
+    "text": "Dedication",
+    "category": "hard",
+    "tags": ["concept", "abstract", "emotion"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-151",
+    "text": "Taco on skateboard",
+    "category": "medium",
+    "tags": ["food", "activity", "funny", "combination"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-152",
+    "text": "Donut lifting weights",
+    "category": "medium",
+    "tags": ["food", "activity", "funny", "combination"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-153",
+    "text": "Banana doing karate",
+    "category": "medium",
+    "tags": ["food", "activity", "funny", "combination"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-154",
+    "text": "Pizza delivering itself",
+    "category": "medium",
+    "tags": ["food", "activity", "funny", "irony"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-155",
+    "text": "Coffee running late",
+    "category": "medium",
+    "tags": ["food", "activity", "funny", "modern"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-156",
+    "text": "Snowboarding squirrel",
+    "category": "medium",
+    "tags": ["animal", "activity", "funny", "sport"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-157",
+    "text": "Llama in sunglasses",
+    "category": "medium",
+    "tags": ["animal", "object", "funny", "cool"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-158",
+    "text": "Firefighter cat",
+    "category": "medium",
+    "tags": ["animal", "occupation", "funny", "combination"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-159",
+    "text": "Programmer dinosaur",
+    "category": "medium",
+    "tags": ["animal", "occupation", "funny", "modern"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-160",
+    "text": "Jellyfish DJ",
+    "category": "medium",
+    "tags": ["animal", "occupation", "funny", "music"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-161",
+    "text": "Cowboy riding chicken",
+    "category": "medium",
+    "tags": ["person", "animal", "funny", "irony"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-162",
+    "text": "Koala mayor",
+    "category": "medium",
+    "tags": ["animal", "occupation", "funny", "political"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-163",
+    "text": "Snail racing",
+    "category": "medium",
+    "tags": ["animal", "activity", "funny", "irony"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-164",
+    "text": "Underwater tea party",
+    "category": "hard",
+    "tags": ["scenario", "fantasy", "creative", "combination"],
+    "estimatedDrawTime": 95,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-165",
+    "text": "Reverse gravity city",
+    "category": "hard",
+    "tags": ["concept", "sci-fi", "abstract", "creative"],
+    "estimatedDrawTime": 100,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-166",
+    "text": "Time-traveling dinosaur",
+    "category": "hard",
+    "tags": ["animal", "concept", "sci-fi", "creative"],
+    "estimatedDrawTime": 95,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-167",
+    "text": "Dream within dream",
+    "category": "hard",
+    "tags": ["concept", "abstract", "creative", "meta"],
+    "estimatedDrawTime": 95,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-168",
+    "text": "Music as color",
+    "category": "hard",
+    "tags": ["concept", "abstract", "sensory", "creative"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-169",
+    "text": "Rush hour",
+    "category": "hard",
+    "tags": ["concept", "modern", "scenario"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-170",
+    "text": "First day of school",
+    "category": "hard",
+    "tags": ["concept", "scenario", "emotion"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-171",
+    "text": "Happiness",
+    "category": "hard",
+    "tags": ["concept", "emotion", "abstract"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-172",
+    "text": "Anxiety",
+    "category": "hard",
+    "tags": ["concept", "emotion", "abstract"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-173",
+    "text": "Excitement",
+    "category": "hard",
+    "tags": ["concept", "emotion", "abstract"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-174",
+    "text": "Confusion",
+    "category": "hard",
+    "tags": ["concept", "emotion", "abstract"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-175",
+    "text": "Dancing cactus",
+    "category": "medium",
+    "tags": ["plant", "activity", "funny", "combination"],
+    "estimatedDrawTime": 70,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-176",
+    "text": "Breakdancing grandma",
+    "category": "medium",
+    "tags": ["person", "activity", "funny", "creative"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-177",
+    "text": "Turtle with jetpack",
+    "category": "medium",
+    "tags": ["animal", "object", "funny", "irony"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-178",
+    "text": "Pharaoh selfie",
+    "category": "medium",
+    "tags": ["person", "activity", "funny", "historical"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-179",
+    "text": "Sushi chef octopus",
+    "category": "medium",
+    "tags": ["animal", "occupation", "funny", "irony"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-180",
+    "text": "Tornado",
+    "category": "easy",
+    "tags": ["nature", "weather"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-181",
+    "text": "Lightning",
+    "category": "easy",
+    "tags": ["nature", "weather"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-182",
+    "text": "Cupcake",
+    "category": "easy",
+    "tags": ["food", "dessert"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-183",
+    "text": "Pumpkin",
+    "category": "easy",
+    "tags": ["food", "nature", "seasonal"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-184",
+    "text": "Igloo",
+    "category": "easy",
+    "tags": ["building", "winter"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-185",
+    "text": "Ladybug",
+    "category": "easy",
+    "tags": ["animal", "insect", "nature"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-186",
+    "text": "Mailbox",
+    "category": "easy",
+    "tags": ["object", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-187",
+    "text": "Owl",
+    "category": "easy",
+    "tags": ["animal", "bird", "nature"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-188",
+    "text": "Sandwich",
+    "category": "easy",
+    "tags": ["food", "common"],
+    "estimatedDrawTime": 35,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-189",
+    "text": "Trophy",
+    "category": "easy",
+    "tags": ["object", "award"],
+    "estimatedDrawTime": 40,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-190",
+    "text": "Sheep wearing headphones",
+    "category": "medium",
+    "tags": ["animal", "object", "funny", "music"],
+    "estimatedDrawTime": 75,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-191",
+    "text": "Hot air balloon",
+    "category": "medium",
+    "tags": ["vehicle", "object", "adventure"],
+    "estimatedDrawTime": 60,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-192",
+    "text": "Windmill",
+    "category": "medium",
+    "tags": ["building", "structure", "nature"],
+    "estimatedDrawTime": 65,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-193",
+    "text": "Samurai hamster",
+    "category": "medium",
+    "tags": ["animal", "character", "funny", "historical"],
+    "estimatedDrawTime": 80,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-194",
+    "text": "Traffic jam",
+    "category": "hard",
+    "tags": ["concept", "modern", "scenario"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-195",
+    "text": "Vacation mood",
+    "category": "hard",
+    "tags": ["concept", "emotion", "abstract"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-196",
+    "text": "Love",
+    "category": "hard",
+    "tags": ["concept", "emotion", "abstract"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-197",
+    "text": "Freedom",
+    "category": "hard",
+    "tags": ["concept", "abstract", "emotion"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-198",
+    "text": "Inspiration",
+    "category": "hard",
+    "tags": ["concept", "abstract", "emotion"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-199",
+    "text": "Ice cream headache",
+    "category": "hard",
+    "tags": ["concept", "emotion", "sensory", "funny"],
+    "estimatedDrawTime": 85,
+    "popularityScore": 0
+  },
+  {
+    "id": "prompt-200",
+    "text": "Multitasking",
+    "category": "hard",
+    "tags": ["concept", "abstract", "modern"],
+    "estimatedDrawTime": 90,
+    "popularityScore": 0
+  }
+]

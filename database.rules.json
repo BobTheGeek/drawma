@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "presence": {
+      "$roomCode": {
+        "$playerId": {
+          ".read": "auth != null",
+          ".write": "auth != null && auth.uid == $playerId"
+        }
+      }
+    },
+    "drawings": {
+      "$roomCode": {
+        "$roundNumber": {
+          "$playerId": {
+            "strokes": {
+              ".read": "auth != null",
+              ".write": "auth != null && auth.uid == $playerId"
+            }
+          },
+          "strokes": {
+            ".read": "auth != null",
+            ".write": "auth != null"
+          }
+        }
+      }
+    }
+  }
+}

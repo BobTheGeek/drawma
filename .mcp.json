@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "Ref": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@refstudio/mcp"
+      ]
+    },
+    "shadcn": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-shadcn"
+      ]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@executeautomation/playwright-mcp-server"
+      ]
+    },
+    "ide": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-vscode"
+      ]
+    }
+  }
+}

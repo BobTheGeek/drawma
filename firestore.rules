@@ -1,0 +1,156 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isGameHost(roomCode) {
+      return isAuthenticated() &&
+             get(/databases/$(database)/documents/games/$(roomCode)).data.hostId == request.auth.uid;
+    }
+
+    function isPlayerInGame(roomCode, playerId) {
+      return isAuthenticated() &&
+             exists(/databases/$(database)/documents/games/$(roomCode)/players/$(playerId)) &&
+             playerId == request.auth.uid;
+    }
+
+    function gameExists(roomCode) {
+      return exists(/databases/$(database)/documents/games/$(roomCode));
+    }
+
+    function getPlayerCount(roomCode) {
+      return get(/databases/$(database)/documents/games/$(roomCode)).data.playerOrder.size();
+    }
+
+    function isValidPlayer(data) {
+      return data.keys().hasAll(['id', 'name', 'color', 'avatar', 'score', 'isSpectator', 'connected', 'isHost']) &&
+             data.id is string &&
+             data.name is string &&
+             data.name.size() >= 1 && data.name.size() <= 20 &&
+             data.color is string &&
+             data.avatar is string &&
+             data.score is number &&
+             data.score >= 0 &&
+             data.isSpectator is bool &&
+             data.connected is bool &&
+             data.isHost is bool;
+    }
+
+    function isValidGameSettings(settings) {
+      return settings.keys().hasAll(['rounds', 'drawTime', 'guessTime']) &&
+             settings.rounds in [3, 5, 7, 10] &&
+             settings.drawTime in [60, 90, 120, 180] &&
+             settings.guessTime in [30, 45, 60, 90];
+    }
+
+    // Prompts collection - read-only for all users
+    match /prompts/{promptId} {
+      allow read: if true; // Allow reading prompts without authentication
+      allow write: if false; // Only admins can write via backend
+    }
+
+    // Games collection
+    match /games/{roomCode} {
+      // Anyone authenticated can read game data
+      allow read: if isAuthenticated();
+
+      // Anyone authenticated can create a game (becomes host)
+      allow create: if isAuthenticated() &&
+                       request.resource.data.hostId == request.auth.uid &&
+                       request.resource.data.status == 'lobby' &&
+                       isValidGameSettings(request.resource.data.settings) &&
+                       request.resource.data.roomCode == roomCode &&
+                       request.resource.data.roomCode.size() == 6 &&
+                       request.resource.data.currentRound == 0 &&
+                       request.resource.data.usedPrompts is list &&
+                       request.resource.data.playerOrder is list;
+
+      // Only host can update game settings
+      // Anyone in game can update game status/phase
+      allow update: if isAuthenticated() && (
+        // Host can update settings and status
+        (isGameHost(roomCode) &&
+         (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['hostId']))) ||
+        // Any player can update current round/drawer/prompt during gameplay
+        (gameExists(roomCode) &&
+         !request.resource.data.diff(resource.data).affectedKeys().hasAny(['hostId', 'settings', 'createdAt', 'roomCode']))
+      );
+
+      // Host can delete game, or auto-delete if empty
+      allow delete: if isAuthenticated() &&
+                       (isGameHost(roomCode) || getPlayerCount(roomCode) == 0);
+
+      // Players subcollection
+      match /players/{playerId} {
+        // Anyone can read players in a game
+        allow read: if isAuthenticated();
+
+        // Anyone can join a game (create their player doc) if not full
+        allow create: if isAuthenticated() &&
+                         playerId == request.auth.uid &&
+                         isValidPlayer(request.resource.data) &&
+                         request.resource.data.id == playerId &&
+                         getPlayerCount(roomCode) < 30;
+
+        // Players can update their own data (except score)
+        // Score updates happen through round scoring
+        allow update: if isAuthenticated() &&
+                         playerId == request.auth.uid &&
+                         (
+                           // Can update connection status
+                           request.resource.data.diff(resource.data).affectedKeys().hasOnly(['connected']) ||
+                           // Can update name/color/avatar in lobby
+                           (resource.data.diff(request.resource.data).affectedKeys().hasOnly(['name', 'color', 'avatar']) &&
+                            get(/databases/$(database)/documents/games/$(roomCode)).data.status == 'lobby') ||
+                           // Score can be incremented (validated by game logic)
+                           request.resource.data.diff(resource.data).affectedKeys().hasOnly(['score'])
+                         );
+
+        // Players can delete their own player doc
+        allow delete: if isAuthenticated() && playerId == request.auth.uid;
+      }
+
+      // Rounds subcollection
+      match /rounds/{roundNumber} {
+        // Anyone in the game can read rounds
+        allow read: if isAuthenticated();
+
+        // Anyone can create a round during active game
+        // Supports both old turn-based and new multi-player structures
+        allow create: if isAuthenticated() &&
+                         gameExists(roomCode) &&
+                         request.resource.data.roundNumber is int &&
+                         request.resource.data.fakeAnswers is map &&
+                         request.resource.data.guesses is map &&
+                         request.resource.data.scores is map &&
+                         (
+                           // OLD structure: single drawer
+                           (request.resource.data.keys().hasAll(['roundNumber', 'drawerId', 'prompt', 'drawing', 'fakeAnswers', 'guesses', 'scores']) &&
+                            request.resource.data.drawerId is string &&
+                            request.resource.data.prompt is string &&
+                            request.resource.data.drawing is string) ||
+                           // NEW structure: multi-player simultaneous
+                           (request.resource.data.keys().hasAll(['roundNumber', 'prompts', 'drawings', 'fakeAnswers', 'guesses', 'scores', 'startedAt']) &&
+                            request.resource.data.prompts is map &&
+                            request.resource.data.drawings is map &&
+                            request.resource.data.startedAt is number)
+                         );
+
+        // Players can update round data during their round
+        // - OLD: Drawer can save drawing
+        // - NEW: All players can save their own drawings
+        // - All players can submit fake answers and guesses
+        // - System can update scores
+        allow update: if isAuthenticated() && gameExists(roomCode);
+
+        // Rounds are not deletable individually (deleted with game)
+        allow delete: if false;
+      }
+    }
+  }
+}
